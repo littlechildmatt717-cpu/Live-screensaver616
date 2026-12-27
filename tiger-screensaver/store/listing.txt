@@ -1,0 +1,24 @@
+APP NAME
+Tiger Screensaver
+
+SHORT DESCRIPTION
+Three live 3D tigers in a jungle. Throw them meat and watch them race to eat it!
+
+FULL DESCRIPTION
+Bring a jungle clearing to life on your screen. Three 3D tigers, a big orange one, a white one and a playful cub, live beside a waterfall, with a large clock above them.
+
+- Swipe up to throw meat. The tigers race for it, pounce, and eat it down to the bone.
+- Tap the ground to throw to an exact spot.
+- Tap a tiger to make it roar.
+- Choose a sunny day, or a moonlit night with fireflies.
+- Turn on jungle sounds, or leave it quiet.
+- Leave it running and the tigers wander, wash, play and sleep by themselves.
+- Set it as your phone's screensaver while it charges, on phones that support screensavers.
+
+Works offline. It does not collect any data.
+
+CATEGORY
+Personalization
+
+DATA SAFETY FORM
+Does your app collect or share any of the required user data types? No
